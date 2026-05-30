@@ -1,0 +1,72 @@
+GENDER CLASSIFICATION ML PROJECT
+
+Project Type:
+Machine Learning (ML)
+
+Category:
+Supervised Learning
+
+Problem Type:
+Binary Classification
+
+Dataset:
+gender_classification_v7.csv
+
+Objective:
+Predict whether a person is Male or Female based on facial measurements and characteristics.
+
+Features:
+1. long_hair
+2. forehead_width_cm
+3. forehead_height_cm
+4. nose_wide
+5. nose_long
+6. lips_thin
+7. distance_nose_to_lip_long
+
+Target Variable:
+gender
+
+Machine Learning Workflow:
+1. Load Dataset
+2. Data Cleaning
+3. Remove Duplicates
+4. Feature Selection
+5. Label Encoding
+6. Train-Test Split
+7. Feature Scaling
+8. Model Training
+9. Model Evaluation
+10. Prediction
+
+Algorithms Used:
+- Random Forest Classifier
+- Decision Tree Classifier
+- Logistic Regression
+- K-Nearest Neighbors (KNN)
+- Gradient Boosting Classifier
+
+Best Model:
+Gradient Boosting Classifier
+
+Accuracy:
+Approximately 96%
+
+Key Concepts Demonstrated:
+- Data Preprocessing
+- Feature Engineering
+- Label Encoding
+- Standardization
+- Classification Models
+- Accuracy Evaluation
+- Confusion Matrix Analysis
+
+Project Classification:
+Artificial Intelligence
+    -> Machine Learning
+        -> Supervised Learning
+            -> Classification
+                -> Binary Classification
+
+Interview Summary:
+This project predicts gender using facial-feature measurements. Multiple machine learning classification algorithms were trained and compared. Gradient Boosting achieved the best performance with approximately 96% accuracy.
